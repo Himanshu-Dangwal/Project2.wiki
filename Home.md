@@ -1,5 +1,7 @@
 # Project Proposal: Neuro-Optical Technologies Web Application
 
+[System Design](https://excalidraw.com/#json=6UVaBVVLoMC_PqjuPWgWJ,U8O9yg7rp9mZwGsparbiRw)
+
 ## Overview
 We propose to develop a web-based application for **Neuro-Optical Technologies**, a company focused on offering advanced image processing capabilities to its users. The web application will allow users to either upload their images or fetch them directly from their Facebook accounts. Once the images are obtained, users can apply various analyses and transformations, such as sentiment analysis, optical character recognition (OCR), image labeling, and more. The backend will leverage **Google Cloud Vision API** to handle image processing, while **Google Firestore** will manage data storage and user-related operations.
 
