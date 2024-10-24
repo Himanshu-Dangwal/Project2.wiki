@@ -92,4 +92,13 @@ The tech stack for this project will consist of:
 ## Conclusion
 This project aims to deliver an intuitive and feature-rich platform that leverages modern cloud technologies to provide advanced image analysis tools for users. With scalable architecture, secure data management, and a wide array of functionalities, the Neuro-Optical Technologies web application will offer a seamless experience for users with diverse needs.
 
+##Flow Diagrms (UI Demo):
+
+<img width="1238" alt="Screenshot 2024-10-24 at 9 38 44 AM" src="https://github.com/user-attachments/assets/9037c0c8-3aad-4617-88b3-202ddf4292cc">
+
+<img width="580" alt="Screenshot 2024-10-24 at 9 39 07 AM" src="https://github.com/user-attachments/assets/eea1697a-7aad-4754-aef7-47b1712c8c76">
+
+<img width="1117" alt="Screenshot 2024-10-24 at 9 39 31 AM" src="https://github.com/user-attachments/assets/e075f1af-6fbf-4cee-be36-d81ed642b318">
+
+
 
